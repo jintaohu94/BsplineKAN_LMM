@@ -1,15 +1,23 @@
 cff-version: 1.2.0
-message: "引用本项目时请注明所使用的代码版本，推荐的文献条目见下方。"
+message: "If you use this code, please cite the journal article below and specify the code version."
 title: "BsplineKAN_LMM"
+repository-code: "https://github.com/jintaohu94/BsplineKAN_LMM"
 authors:
-  - family-names: "胡"
-    given-names: "金涛"
+  - family-names: "Hu"
+    given-names: "Jintao"
 preferred-citation:
-  type: thesis
-  title: "基于 KAN 的微分方程动力系统辨识算法"
+  type: article
+  title: "Approximation and error bounds for Kolmogorov-Arnold networks applications to dynamical system discovery via linear multistep methods"
   authors:
-    - family-names: "胡"
-      given-names: "金涛"
-  institution:
-    name: "上海师范大学"
+    - family-names: "Hu"
+      given-names: "Jintao"
+    - family-names: "Tian"
+      given-names: "Hongjiong"
+    - family-names: "Guo"
+      given-names: "Qian"
+  journal: "Communications in Nonlinear Science and Numerical Simulation"
   year: 2026
+  month: 9
+  volume: 160
+  start: 109953
+  doi: "10.1016/j.cnsns.2026.109953"

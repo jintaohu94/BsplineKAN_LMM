@@ -28,4 +28,8 @@ Start with [Cubic2D.ipynb](Cubic2D.ipynb) and run the cells in order. For CPU on
 
 [Multistep methods](lmm.py) · [KAN](kan.py) · [DNN](DNN.py) · [Training and prediction](experiment.py) · [Filters](filters.py) · [Plots](plotting.py)
 
-[Citation](docs/CITATION.cff) · [B-spline KAN notice](docs/NOTICE-BKAN.txt) · [MLNN notice](docs/NOTICE-MLNN.txt)
+## Citation
+
+Jintao Hu, Hongjiong Tian, and Qian Guo. [Approximation and error bounds for Kolmogorov-Arnold networks applications to dynamical system discovery via linear multistep methods](https://doi.org/10.1016/j.cnsns.2026.109953). *Communications in Nonlinear Science and Numerical Simulation* **160** (2026), 109953.
+
+[CITATION.cff](docs/CITATION.cff) · [B-spline KAN notice](docs/NOTICE-BKAN.txt) · [MLNN notice](docs/NOTICE-MLNN.txt)
