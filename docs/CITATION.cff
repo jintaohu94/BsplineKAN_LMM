@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "引用本项目时请注明所使用的代码版本，推荐的文献条目见下方。"
+title: "BsplineKAN_LMM"
+authors:
+  - family-names: "胡"
+    given-names: "金涛"
+preferred-citation:
+  type: thesis
+  title: "基于 KAN 的微分方程动力系统辨识算法"
+  authors:
+    - family-names: "胡"
+      given-names: "金涛"
+  institution:
+    name: "上海师范大学"
+  year: 2026
